@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom, #FCF9EA 50%,
+            #BADFDB 50%);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    width: 400px;
+    height: max-content;
+    min-height: 400px;
+    background-color: white;
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px 10px #FFA4A4;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+main form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 30px;
+}
+
+main form input,
+form button {
+    border: none;
+    background-color: transparent;
+    outline: none;
+    padding: 10px;
+}
+
+form button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+main form i {
+    opacity: 0.6;
+}
+
+#weatherInfo {
+    margin-top: 20px;
+    color: darkslategray;
+}
+
+#weatherInfo img {
+    width: 100px;
+}
+
+#weatherInfo h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+#weatherInfo h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+#weatherInfo p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+#weatherInfo hr {
+    margin: 10px 0;
+    border: 0;
+    height: 1px;
+    background: lightgray;
+}
+
+
+
+.weather-box {
+    background-color: lightblue;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+
+}
